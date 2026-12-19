@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.urntt.invisibility.mixin",
+	"compatibilityLevel": "JAVA_${java_version}",
+	"client": [
+		"EntityRendererMixin",
+		"LivingEntityRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

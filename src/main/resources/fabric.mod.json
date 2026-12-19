@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "invisibility",
+	"version": "${version}",
+	"name": "invisibility",
+	"description": "Shows invisible entities translucent or visible.",
+	"authors": [
+		"urntt"
+	],
+	"contact": {
+		"homepage": "https://github.com/urntt/invisibility",
+		"sources": "https://github.com/urntt/invisibility",
+		"issues": "https://github.com/urntt/invisibility/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/invisibility/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.urntt.invisibility.InvisibilityClient"
+		],
+		"modmenu": [
+			"com.urntt.invisibility.compat.ModMenuIntegration"
+		],
+		"oneconfig:config": [
+			"com.urntt.invisibility.compat.oneconfig.OneConfigIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "invisibility.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=${java_version}",
+		"fabric-api": ">=${fabric_api_version}"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"oneconfig": "*"
+	}
+}

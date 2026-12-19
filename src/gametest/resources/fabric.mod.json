@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "invisibility-gametest",
+	"version": "0.0.0",
+	"name": "invisibility game tests",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": [
+			"com.urntt.invisibility.gametest.InvisibilityLogicGameTest",
+			"com.urntt.invisibility.gametest.InvisibilityConfigScreenGameTest",
+			"com.urntt.invisibility.gametest.InvisibilityClientGameTest",
+			"com.urntt.invisibility.gametest.InvisibilityMultiplayerGameTest"
+		]
+	},
+	"mixins": [
+		"invisibility-gametest.mixins.json"
+	],
+	"depends": {
+		"invisibility": "*"
+	}
+}
