@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.0+26.4.1] - 2026-12-20
+
 ### Added
 
 - Show invisible entities on the client: drawn translucent, the way vanilla shows invisible teammates, or drawn normally, as if they were not invisible. Item frames have no translucent look and are drawn normally in both styles. Name tags of invisible entities follow the rules for visible entities.
