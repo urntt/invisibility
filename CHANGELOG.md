@@ -17,3 +17,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Add optional [Mod Menu](https://modrinth.com/mod/modmenu) support, which opens the configuration screen from its mod list.
 - Add optional [OneConfig](https://modrinth.com/mod/oneconfig) support. OneConfig manages the toggle on the mod's card, which is off by default, and the display style and entity filter on the mod's page. It has no defaults, reset rules, or multiplayer settings: once the mod is turned on there, it applies in singleplayer and on every server, and OneConfig profiles take the place of server lists.
 - Add English and Simplified Chinese translations.
+- Add a mod icon: a figure whose left half is solid and right half faint.

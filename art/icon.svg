@@ -1,0 +1,58 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <!-- a figure standing upright and facing the viewer, with a broad torso and its arms held out a little,
+         drawn around (0, 0) -->
+    <g id="figure" fill="none" stroke="#ff4fa0" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="0" cy="-176" r="38" fill="#ff4fa0" stroke="none"/>
+      <path d="M0 -92 L0 26" stroke-width="104"/>
+      <path d="M-56 -90 L-112 -30 L-140 34" stroke-width="32"/>
+      <path d="M56 -90 L112 -30 L140 34" stroke-width="32"/>
+      <path d="M-28 52 L-50 136 L-62 214" stroke-width="34"/>
+      <path d="M28 52 L50 136 L62 214" stroke-width="34"/>
+    </g>
+    <!-- the figure's left and right halves, split down its middle -->
+    <clipPath id="left"><rect x="-300" y="-300" width="300" height="600"/></clipPath>
+    <clipPath id="right"><rect x="0" y="-300" width="300" height="600"/></clipPath>
+  </defs>
+
+  <rect width="1024" height="1024" fill="none"/>
+  <g transform="translate(0 50)">
+    <!-- hair clip: unchanged -->
+    <g transform="translate(600 120) rotate(20 130 58) scale(1.5)">
+    <path d="M28 57
+             C28 49, 28 42, 29 36
+             C31 27, 39 23, 48 27
+             C67 35, 89 43, 105 50
+             C115 54, 115 58, 105 62
+             C89 69, 67 78, 48 86
+             C39 90, 31 86, 29 77
+             C28 70, 28 64, 28 57
+             Z"
+          fill="#ff4fa0"/>
+    <path d="M104 16 L104 69
+             C104 108, 156 108, 156 69
+             L156 16"
+          fill="none"
+          stroke="#ff4fa0"
+          stroke-width="22"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+    <path d="M232 57
+             C232 49, 232 42, 231 36
+             C229 27, 221 23, 212 27
+             C193 35, 171 43, 155 50
+             C145 54, 145 58, 155 62
+             C171 69, 193 78, 212 86
+             C221 90, 229 86, 231 77
+             C232 70, 232 64, 232 57
+             Z"
+          fill="#ff4fa0"/>
+    </g>
+
+    <!-- the figure: its left half shown, its right half still faint, as if half invisible -->
+    <g transform="translate(511 560) scale(1.45)">
+      <use xlink:href="#figure" clip-path="url(#left)"/>
+      <use xlink:href="#figure" clip-path="url(#right)" opacity="0.3"/>
+    </g>
+  </g>
+</svg>
